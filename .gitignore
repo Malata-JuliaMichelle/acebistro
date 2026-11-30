@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Runtime files
+storage/logs/*
+!storage/logs/.gitkeep
+storage/sessions/*
+!storage/sessions/.gitkeep
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/scms.sqlite
+storage/*.sqlite*
+
+# Dependencies and tooling
+vendor/
+.phpunit.cache/
+.phpunit.result.cache
+phpunit.phar
+.phide/
+.user.ini
+*.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
